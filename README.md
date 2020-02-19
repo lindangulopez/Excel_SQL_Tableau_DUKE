@@ -1,7 +1,11 @@
 # Excel_SQL_Tableau_DUKE
 Capstone Project
 
-Short Term Rental Market Analysis Workflow
+Short Term Rental Market Analysis 
+
+Workflow
+
+
 A) Frame the Problem as Questions:
 - Should Watershed enter the short-term rental market using some of this client’s property portfolio, or not? 
 - If so, which properties should be converted first? 
