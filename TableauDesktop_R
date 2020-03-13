@@ -1,0 +1,32 @@
+Setting Up Tableau Desktop with R 
+Tableau communicates with R using a package called Rserve.
+
+If you do not already have R, you will want to install R and Rserve on computer running Tableau Desktop. You can get R from http://cran.us.r-project.org/. 
+
+You can install and initiate Rserve from R command line by entering: 
+install.packages("Rserve"); library(Rserve); Rserve() 
+
+Alternatively, you can have Tableau run R scripts on a remote server running Rserve. 
+
+http://www.tableausoftware.com/about/blog/2013/10/tableau-81-and-r-25327
+
+Configure an Rserve Connection 
+To configure an Rserve connection, follow these steps: 
+
+On the Help menu in Tableau Desktop choose Settings and Performance > Manage R Connection to open the Rserve connection dialog box. 
+￼ 
+Enter or select a server name using a domain or an IP address. The drop-down list includes localhost and the server you most recently connected to. 
+
+Specify a port. Port 6311 is the default port for Rserve servers. 
+If the server requires credentials, specify a Username and Password. 
+
+Click Test Connection. 
+Click OK. 
+
+If no connection can be established, an error message is displayed. Click Show Details in the message to see any diagnostic information returned by the server. 
+
+http://onlinehelp.tableausoftware.com/current/pro/online/en-us/help.htm#r_connection_manage.html 
+
+Required Packages
+You may be prompted to install package for R that are required by the scripts in the workbook.
+  
